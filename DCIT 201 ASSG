@@ -1,0 +1,22 @@
+public class ClassAverageCalculator
+{
+    public static double CalculateClassAverage(double score1, double score2)
+    {
+        return (score1 + score2) / 2.0;
+    }
+    public static double CalculateClassAverage(double score1, double score2, double score3)
+    {
+        return (score1 + score2 + score3) / 3.0;
+    }
+    public static double CalculateClassAverage(double[] scores)
+    {
+        double total = 0.0;
+        foreach (double score in scores)
+        {
+            total += score;
+        }
+        return scores.Length == 0 ? 0.0 : total / scores.Length;
+    }
+
+   
+
